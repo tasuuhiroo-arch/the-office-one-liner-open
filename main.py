@@ -5,6 +5,7 @@ Writes the one-line office joke to entry.txt.
 
 import os
 
+# One line, no setup: the job ad is the setup.
 ENTRY_TEXT = "My job description said 'other duties as assigned' - nobody warned me that meant my whole personality."
 
 
