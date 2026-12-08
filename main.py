@@ -1,3 +1,8 @@
+"""Entry for the make.fun bounty "The Office One-Liner Open".
+
+Writes the one-line office joke to entry.txt.
+"""
+
 import os
 
 ENTRY_TEXT = "My job description said 'other duties as assigned' - nobody warned me that meant my whole personality."
